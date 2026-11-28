@@ -15,6 +15,14 @@ https://henriquemmafra.github.io/imagolab/
 - Caixa de comandos em português com interpretador local de intenções. Um servidor de IA próprio pode ser conectado opcionalmente; nenhum modelo generativo está embutido nesta versão.
 - Processamento no próprio navegador, sem armazenamento no GitHub; limpeza ao fechar/recarregar ou após período configurável de inatividade.
 
+## Modo ImageJ
+Botão **ImageJ** (topo) ou **Publicação → Abrir no ImageJ**: roda o ImageJ 1.54u original no navegador via CheerpJ (WebAssembly). Dá TIFF 16 bits, stacks, calibração DICOM, medidas, histograma e macros. Botões: enviar original/editada, abrir arquivo, baixar TIFF, trazer de volta ao ImagoLab.
+
+- `imagej/ij.jar`: compilado do código-fonte oficial (github.com/imagej/ImageJ, 1.54u, domínio público), bytecode Java 8.
+- `imagej/bridge.jar` (fonte em `imagej/src/Bridge.java`): ponte mínima JS ↔ ImageJ.
+- O motor CheerpJ vem do CDN da Leaning Technologies (precisa de internet). Licença gratuita para projeto pessoal/open-source; uso comercial exige licença deles.
+- Plugins do Fiji não estão incluídos.
+
 ## Implantação
 GitHub Settings → Pages → Deploy from a branch → main → / (root) → Save.
 
