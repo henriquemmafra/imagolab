@@ -23,6 +23,9 @@ Botão **ImageJ** (topo) ou **Publicação → Abrir no ImageJ**: roda o ImageJ 
 - O motor CheerpJ vem do CDN da Leaning Technologies (precisa de internet). Licença gratuita para projeto pessoal/open-source; uso comercial exige licença deles.
 - Plugins do Fiji não estão incluídos.
 
+## Camada (editor com camadas)
+Botão **Camada** (topo) ou https://henriquemmafra.github.io/imagolab/camada/ — editor estilo Photoshop: remover fundo deixando transparente, camadas (opacidade, mesclagem, reordenar), separar objetos em camadas, laço, varinha mágica, balde, pincel, borracha, restaurar, texto. Abre e exporta PSD com camadas e PNG transparente. Detalhes em `camada/README.md`.
+
 ## Implantação
 GitHub Settings → Pages → Deploy from a branch → main → / (root) → Save.
 
